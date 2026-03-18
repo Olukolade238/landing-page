@@ -1,0 +1,77 @@
+@import"./reset.css";
+
+.container { /* Main */
+    width: min(100% - 30px, 1000px);
+    margin-inline: auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.center {
+    display: grid;
+    place-items: center;
+}
+
+/* Header */
+header {
+    height: 60px;
+    /* background-color: rgb(27, 150, 150); */
+    line-height: 60px;
+    color: #fff;
+}
+
+ul {
+    gap: 20px;
+}
+
+nav ul li { /* to make the listed items not have bullets in them */
+    font-size: 17px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #e5dede;
+    cursor: pointer;
+    transition: all 0.25s ease-in-out;
+}
+
+nav ul li a:hover{
+    /* text-decoration: underline */
+    color:#f3c0c0;
+}
+
+/* Hero Banner */
+.hero-banner {
+    height: calc(100svh - 60px);
+    background: rgba(148, 130, 130, 0) url('../media/Stars\ Background.jpg') center / cover no-repeat;
+}
+
+.hero-content {
+    color: #fff;
+
+    h2 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 15px;
+        margin: 10px 0 50px;
+    }
+}
+
+.hero-content a { /* for the button */
+    padding: 10px 24px 14px;
+    background-color: blue;
+    border-radius: 50px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+}
